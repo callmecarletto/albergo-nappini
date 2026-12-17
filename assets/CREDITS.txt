@@ -1,0 +1,12 @@
+Crediti asset - Albergo Ristorante Nappini (anteprima proposta)
+
+hero.mp4, hero-m.mp4, hero.jpg  https://mixkit.co/free-stock-video/snowy-mountains-with-pine-trees-during-sunrise-30935/  (Mixkit Stock Video Free License: uso commerciale gratuito, attribuzione non obbligatoria; sorgente 720p, hero.mp4 riscalato a 1280px, 14s)
+s-sciatori-pista-abeti.jpg  https://www.pexels.com/photo/13356970/  (Pexels License: uso commerciale gratuito, attribuzione non obbligatoria)
+s-famiglia-sci.jpg  https://www.pexels.com/photo/9283159/  (Pexels License: uso commerciale gratuito, attribuzione non obbligatoria)
+s-sentiero-bosco-estate.jpg  https://www.pexels.com/photo/16724686/  (Pexels License: uso commerciale gratuito, attribuzione non obbligatoria)
+s-tortellini.jpg  https://www.pexels.com/photo/2412950/  (Pexels License: uso commerciale gratuito, attribuzione non obbligatoria)
+s-porcino-bosco.jpg  https://www.pexels.com/photo/39891033/  (Pexels License: uso commerciale gratuito, attribuzione non obbligatoria)
+
+Nessuno stock per villa/giardino: ci sono già molte foto vere della villa Liberty e del giardino in own/.
+Logo: VERO. assets/logo.png = https://hotelnappini.it/wp-content/uploads/2023/08/g-1.png (500x500).
+Foto vere: assets/own/ (vedi own/SOURCE.txt). Portali turistici (bolognawelcome.com / appenninobolognese) controllati: scheda presente ma nessuna foto propria dell'albergo scaricabile.
